@@ -1,6 +1,6 @@
 # order-integration-hub
 
-[![CI](https://github.com/Sunil994923/order-integration-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Sunil994923/order-integration-hub/actions/workflows/ci.yml)
+[![CI](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/order-integration-hub.yml/badge.svg)](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/order-integration-hub.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Apache Camel 4](https://img.shields.io/badge/Apache%20Camel-4.23-D8281C?style=flat-square&logo=apache&logoColor=white)
