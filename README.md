@@ -1,10 +1,12 @@
 # order-integration-hub
 
-[![CI](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/order-integration-hub.yml/badge.svg)](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/order-integration-hub.yml)
+[![CI](https://github.com/Sunil994923/order-integration-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Sunil994923/order-integration-hub/actions/workflows/ci.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Apache Camel 4](https://img.shields.io/badge/Apache%20Camel-4.23-D8281C?style=flat-square&logo=apache&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-4.x-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+> 🧩 **One order, end to end** · **order-integration-hub** → [camel-integration-patterns](https://github.com/Sunil994923/camel-integration-patterns) → [python-order-integration-platform](https://github.com/Sunil994923/python-order-integration-platform) → [mysql-snowflake-pipeline](https://github.com/Sunil994923/mysql-snowflake-pipeline) → [ai-code-review-agent](https://github.com/Sunil994923/ai-code-review-agent) · [all projects](https://github.com/Sunil994923)
 
 An event-driven order integration service. It accepts orders over REST, publishes them to Kafka, and uses Apache Camel to enrich, de-duplicate and route each order to the right downstream topic. Invalid or failing messages go to a dead-letter topic instead of being lost.
 
